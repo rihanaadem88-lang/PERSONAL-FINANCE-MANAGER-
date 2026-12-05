@@ -21,7 +21,7 @@ No.| Full Name| Student ID| Role
 3| Yeweynshet Kindu| 0679/17| Member
 4| Nejat Hussen| 0512/17| Member
 5| Kidist Yimam| 1545/17| Member
-6| Bilal Alemu| 0513/17| Member
+6| Bilal Alemu| 0513/17| BilalAlemu88-tech |Member
 
 4. Technologies and Tools
 
